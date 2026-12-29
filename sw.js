@@ -1,7 +1,7 @@
 /* مساعد ورشة المحركات والطلمبات — service worker
    كل ملف بيتخزن لوحده: لو واحد رجع 404 الباقي بيفضل شغال.
    النسخة الجديدة بتستنى لحد ما المستخدم يدوس «حدّث» (أو يقفل البرنامج ويفتحه). */
-const C='workshop-v2-2-0';
+const C='workshop-v2-3-0';
 const F=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./icon-180.png'];
 
 self.addEventListener('install',e=>{
